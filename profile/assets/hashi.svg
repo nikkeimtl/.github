@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="116" viewBox="0 0 500 116" role="img" aria-labelledby="title">
+  <title id="title">Hashi · Passerelle API</title>
+  <rect width="500" height="116" rx="14" fill="#282339"/>
+  <g transform="translate(14 14) scale(.86)"><g fill="none" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 65 Q29 30 45 34 M20 55 V72" stroke="#F2EEE4"/>
+    <path d="M56 34 Q71 30 85 65 M80 55 V72" stroke="#C9B9F3"/>
+    <path d="M12 59 H88" stroke="#F2EEE4" stroke-width="7"/>
+  </g></g>
+  <text x="114" y="58" fill="#F2EEE4" font-family="system-ui, sans-serif" font-size="37" font-weight="700" letter-spacing="-1.5">Hashi</text>
+  <text x="116" y="86" fill="#C9B9F3" font-family="system-ui, sans-serif" font-size="17" font-weight="400" letter-spacing="0">Passerelle API</text>
+</svg>

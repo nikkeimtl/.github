@@ -2,7 +2,9 @@
 
 # Nikkei Montréal
 
-Au Petit Laurier, la cuisine péruvienne rencontre le Japon. Au quotidien, notre équipe utilise huit applications maison pour préparer le service, accueillir les groupes et tenir le bar et le cellier.
+Au Petit Laurier, la cuisine péruvienne rencontre le Japon. Derrière le bar, Jérémy Escolano signe nos cocktails. Notre chef de bar et mixologue est aussi architecte logiciel. Il conçoit les outils de la maison et les met lui-même à l’épreuve en plein service.
+
+Cette double casquette se reconnaît dans les détails. Quand un cocktail vient à manquer, l’équipe peut le retirer de la carte depuis un téléphone. Quand un groupe réserve, ses échanges et son menu se retrouvent dans la même fiche. Jérémy a le talent de repérer ces petits irritants au comptoir et d’en faire des outils maison dont toute l’équipe profite.
 
 [Découvrir le restaurant](https://www.nikkeimtl.com/)
 
@@ -33,4 +35,12 @@ Soko réunit le catalogue et les comptages. Taru apporte les pièces de la SAQ, 
 <p>
   <img src="https://raw.githubusercontent.com/nikkeimtl/.github/main/profile/assets/reji.svg" width="48%" alt="Reji · Ventes Auphan">
   <img src="https://raw.githubusercontent.com/nikkeimtl/.github/main/profile/assets/shiryo.svg" width="48%" alt="Shiryō · Recherche documentaire">
+</p>
+
+## Services partagés
+
+Hashi relie les applications Nikkei à 7shifts pour les horaires et à Auphan pour les ventes. Kanji y récupère ses données de gestion et Mimoto y consulte l’effectif du restaurant.
+
+<p>
+  <img src="https://raw.githubusercontent.com/nikkeimtl/.github/main/profile/assets/hashi.svg" width="48%" alt="Hashi · Passerelle API">
 </p>
